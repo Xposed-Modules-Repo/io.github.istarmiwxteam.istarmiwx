@@ -2,7 +2,7 @@
 
 [![Stars](https://img.shields.io/github/stars/Xposed-Modules-Repo/io.github.istarmiwxteam.istarmiwx)](https://github.com/Xposed-Modules-Repo/io.github.istarmiwxteam.istarmiwx/stargazers) [![下载量](https://img.shields.io/github/downloads/Xposed-Modules-Repo/io.github.istarmiwxteam.istarmiwx/total)](https://github.com/Xposed-Modules-Repo/io.github.istarmiwxteam.istarmiwx/releases) [![最新版本](https://img.shields.io/github/v/release/Xposed-Modules-Repo/io.github.istarmiwxteam.istarmiwx)](https://github.com/Xposed-Modules-Repo/io.github.istarmiwxteam.istarmiwx/releases) [![Telegram](https://img.shields.io/badge/Telegram-频道-229ED9)](https://t.me/iStarMiWx)
 
-作者 **iStar**。适配 Android 微信 8.0.80（构建号 3220）。1.0.0 版免费使用，无需激活。
+作者 **iStar**。适配 Android 微信 8.0.80（构建号 3220）。
 
 ## 快速上手
 
